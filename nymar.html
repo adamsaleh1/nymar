@@ -1,0 +1,389 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neymar & Tina ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #fff0f5, #ffe4ec);
+      min-height: 100vh;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 900px;
+      margin: auto;
+      padding: 35px 0;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .top {
+      margin-bottom: 25px;
+    }
+
+    .top h1 {
+      font-size: 42px;
+      color: #d6336c;
+      margin-bottom: 8px;
+    }
+
+    .top p {
+      color: #777;
+      font-size: 17px;
+    }
+
+    .couple {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 25px;
+      margin: 30px 0;
+      flex-wrap: wrap;
+    }
+
+    .person {
+      width: 260px;
+      min-height: 180px;
+      background: rgba(255,255,255,.8);
+      border-radius: 22px;
+      padding: 35px 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      transition: .3s;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .person:hover {
+      transform: translateY(-7px);
+    }
+
+    .person-icon {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+
+    .person h2 {
+      color: #d6336c;
+      font-size: 30px;
+    }
+
+    .heart-between {
+      font-size: 45px;
+      animation: heartbeat 1.2s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.25);
+      }
+    }
+
+    .message {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,.07);
+      margin-top: 25px;
+    }
+
+    .message h3 {
+      color: #d6336c;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    .message p {
+      line-height: 1.8;
+      color: #666;
+    }
+
+    .buttons {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      border: none;
+      padding: 13px 22px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: .25s;
+    }
+
+    .love-btn {
+      background: #d6336c;
+      color: white;
+    }
+
+    .love-btn:hover {
+      background: #b92558;
+      transform: scale(1.05);
+    }
+
+    .message-btn {
+      background: white;
+      color: #d6336c;
+      border: 1px solid #f0b4c7;
+    }
+
+    .message-btn:hover {
+      background: #fff5f8;
+    }
+
+    .counter {
+      margin-top: 15px;
+      color: #777;
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 20px;
+      padding: 18px;
+      background: #fff5f8;
+      border-radius: 15px;
+      color: #c42c62;
+      animation: appear .4s ease;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    footer {
+      margin-top: 35px;
+      color: #999;
+      font-size: 14px;
+    }
+
+    .floating-heart {
+      position: fixed;
+      bottom: -30px;
+      font-size: 20px;
+      pointer-events: none;
+      animation: floatUp 5s linear forwards;
+      z-index: 1;
+    }
+
+    @keyframes floatUp {
+      0% {
+        opacity: 0;
+        transform: translateY(0) rotate(0deg);
+      }
+
+      15% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+        transform: translateY(-110vh) rotate(360deg);
+      }
+    }
+
+    @media (max-width: 650px) {
+
+      .top h1 {
+        font-size: 32px;
+      }
+
+      .person {
+        width: 90%;
+        max-width: 300px;
+      }
+
+      .heart-between {
+        font-size: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="top">
+      <h1>Neymar & Tina ❤️</h1>
+      <p>صفحة صغيرة لمحبة كبيرة</p>
+    </div>
+
+    <div class="couple">
+
+      <div class="person">
+        <div class="person-icon">⚽</div>
+        <h2>Neymar</h2>
+      </div>
+
+      <div class="heart-between">
+        ❤️
+      </div>
+
+      <div class="person">
+        <div class="person-icon">✨</div>
+        <h2>Tina</h2>
+      </div>
+
+    </div>
+
+    <div class="message">
+
+      <h3>لحظة جميلة ❤️</h3>
+
+      <p>
+        بعض الأشخاص وجودهم بيخلي اللحظات العادية
+        أحلى بكتير.
+        <br>
+        Neymar & Tina — always a beautiful story.
+      </p>
+
+      <div class="buttons">
+
+        <button class="love-btn" onclick="addLove()">
+          ❤️ بحبهم
+        </button>
+
+        <button class="message-btn" onclick="showMessage()">
+          💌 افتح الرسالة
+        </button>
+
+      </div>
+
+      <div class="counter">
+        عدد القلوب:
+        <strong id="loveCount">0</strong>
+      </div>
+
+      <div id="hiddenMessage" class="hidden-message">
+        💗 مهما كانت المسافات، الذكريات الحلوة بتفضل دايمًا.
+      </div>
+
+    </div>
+
+    <footer>
+      Made with ❤️ for Neymar & Tina
+    </footer>
+
+  </div>
+
+
+  <script>
+
+    let loveCount = 0;
+
+    function addLove() {
+
+      loveCount++;
+
+      document.getElementById("loveCount").textContent =
+        loveCount;
+
+      createHeart();
+    }
+
+
+    function showMessage() {
+
+      const message =
+        document.getElementById("hiddenMessage");
+
+      if (message.style.display === "block") {
+
+        message.style.display = "none";
+
+      } else {
+
+        message.style.display = "block";
+
+      }
+    }
+
+
+    function createHeart() {
+
+      const heart =
+        document.createElement("div");
+
+      heart.className =
+        "floating-heart";
+
+      const hearts = [
+        "❤️",
+        "💗",
+        "💕",
+        "💖",
+        "💓"
+      ];
+
+      heart.textContent =
+        hearts[
+          Math.floor(
+            Math.random() * hearts.length
+          )
+        ];
+
+      heart.style.left =
+        Math.random() * 100 + "vw";
+
+      heart.style.fontSize =
+        (15 + Math.random() * 20) + "px";
+
+      heart.style.animationDuration =
+        (3 + Math.random() * 3) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+
+        heart.remove();
+
+      }, 6000);
+    }
+
+
+    setInterval(() => {
+
+      if (Math.random() > 0.45) {
+
+        createHeart();
+
+      }
+
+    }, 900);
+
+  </script>
+
+</body>
+</html>
+```
